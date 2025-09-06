@@ -1,0 +1,92 @@
+body {
+  background-image: url('/public/background.jpg');
+  /* background: linear-gradient(to bottom, #006400, #004d00);  */
+  font-family: 'Playfair Display', serif;
+  /* min-height: 100vh; */
+  max-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+  min-width: 100vw;
+  max-width: 100vw;
+  overflow: hidden; /* Prevents scrolling */
+}
+
+html {
+  height: 100%;
+  width: 100%;
+  overflow: hidden; /* Prevents scrolling */
+}
+
+:root {
+  --deal-card-dealer-x: calc(-35vw - 62.5px); /* 50vw centers the card, 62.5px is half the card width */
+  --deal-card-dealer-y: 10vh; /* Adjust this value as needed */
+  --deal-card-player-x: calc(-35vw - 62.5px); /* 50vw centers the card, 62.5px is half the card width */
+  --deal-card-player-y: 50vh;
+}
+
+/* Card Position: 
+  Top: 186.796875, 
+  Left: 1051.3125, 
+  Right: 1176.3125, 
+  Bottom: 361.796875, 
+  Width: 125, 
+  Height: 175 */
+
+.table {
+  position: relative;
+  height: 100vh;
+}
+
+/* .card-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+} */
+
+.card {
+  width: 125px;
+  height: 175px;
+  perspective: 1000px;
+  margin: 10px;
+}
+
+.card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  text-align: center;
+  transition: transform 0.6s;
+  transform-style: preserve-3d;
+  transform: rotateY(180deg);
+}
+
+.card-front, .card-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+}
+
+.card-back {
+  transform: rotateY(180deg);
+}
+
+.player-game-state {
+  background: rgba(226, 226, 213, 0.6);
+  padding: 10px;
+  border-radius: 5px;
+  position: fixed;
+  bottom: 25px; /* Adjust as needed */
+  right: 25px; /* Adjust as needed */
+  width: auto;
+  height: auto;
+}
+
+.chips h4 {
+  text-align: left;
+  margin-top: 0;
+}

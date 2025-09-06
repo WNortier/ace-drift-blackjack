@@ -1,0 +1,95 @@
+
+@keyframes placeChip1 {
+    0% {
+        transform: translate(0, 0);
+    }
+    100% {
+        transform: translate(calc(30vw), calc(-30vh));
+        bottom: 0px;
+        left: 0px;
+    }
+}
+
+.move-chip-1 {
+    animation: placeChip1 1s forwards;
+}
+
+.chips-container {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px; /* Space between chips */
+}
+
+.chips {
+  background: rgba(226, 226, 213, 0.6);
+  padding: 20px;
+  border-radius: 5px;
+  position: fixed;
+  bottom: 25px; /* Adjust as needed */
+  left: 25px; /* Adjust as needed */
+  width: 490px;
+  height: 150px;
+}
+
+/* 
+--deal-card-dealer-x: calc(-35vw - 62.5px); 
+--deal-card-dealer-y: 100px; 
+--deal-card-player-x: calc(-35vw - 62.5px); 
+--deal-card-player-y: 500px;
+*/
+
+
+/* 
+--chips-x: 0px;
+--chips-y: -280px;
+*/
+.chip {
+  width: 50px; /* Adjust as needed */
+  height: 50px; /* Adjust as needed */
+  perspective: 1000px;
+}
+
+.chip-1 {
+    position: absolute;
+    bottom: 0px;
+    left: 0px;
+}
+
+.chip-5 {
+    position: absolute;
+
+    bottom: 0;
+    left: 4px;
+}
+
+.chip-25 {
+    position: absolute;
+    bottom: 0;
+    left: 8px;
+}
+
+.chip-50 {
+    position: absolute;
+    bottom: 0;
+    left: 8px;
+}
+
+.chip-100 {
+    position: absolute;
+
+    bottom: 0;
+    left: 12px;
+}
+
+.chip-500 {
+    position: absolute;
+
+    bottom: 0;
+    left: 16px;
+}
+
+/* .chip:hover {
+  transform: translateY(-10px); 
+  transition: transform 0.3s; 
+} */
